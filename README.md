@@ -1,4 +1,4 @@
-# US-Healthcare-Hospital-Billing-Analysis-2018-2021-
+# US-Healthcare-Hospital-Billing-Analysis-2018-2021
 
 ## 📌 Project Overview
 An end-to-end Revenue Cycle Management (RCM) and healthcare billing analytics dashboard built in **Microsoft Power BI** to evaluate hospital claim volumes, charge distributions, payer performance, timely filing compliance, and aged accounts receivable (AR) across **483 workers' compensation claims**[cite: 10].
