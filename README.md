@@ -76,7 +76,9 @@ Raw institutional billing records were cleaned, standardized, and enriched prior
 ## 📂 Repository Structure
 ```text
 ├── Dashboard_Screenshots/
-│   ├── Hospital_Claim_Billing_Analysis.png
-│   └── Insurance_Provider_Analytics.png
-├── Workers_Comp_Billing_Analysis.pbix
+│   ├── Hospital_Billing_Dashboard.png
+│   └── Insurance_Provider_Dashboard.png
+├── Cleaned_US_Healthcare_Billing_Data.xlsx
+├── Hospital_Claim_Billing_Analysis.pbix
+├── Dashboard_Report.pdf
 └── README.md
